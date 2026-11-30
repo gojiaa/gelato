@@ -9,7 +9,7 @@
       "hash": "AE3A08533F90242441D0A922B9BDAB42AAB3A57BF2F65F314B577F3FBC1B381B"
     }
   },
-  "bin": "bin/spotifast.exe",
+  "bin": "spotifast-v$version-x86_64-pc-windows-msvc/spotifast.exe",
   "shortcuts":[
     ["spotifast.exe","Spotifast"]
   ],
