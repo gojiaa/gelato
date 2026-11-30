@@ -5,8 +5,8 @@
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/crmne/spotifast/releases/download/v0.17.3/spotifast-v0.17.3-aarch64-pc-windows-msvc.zip",
-      "hash": "ae3a08533f90242441d0a922b9bdab42aab3a57bf2f65f314b577f3fbc1b381b"
+      "url": "https://github.com/crmne/spotifast/releases/download/v0.17.3/spotifast-v0.17.3-x86_64-pc-windows-msvc.zip",
+      "hash": "AE3A08533F90242441D0A922B9BDAB42AAB3A57BF2F65F314B577F3FBC1B381B"
     }
   },
   "bin": "spotifast.exe",
@@ -17,7 +17,7 @@
   "autoupdate": {
     "architecture": {
       "64bit": {
-        "url": "https://github.com/crmne/spotifast/releases/download/v$version/spotifast-v$version-aarch64-pc-windows-msvc.zip"
+        "url": "https://github.com/crmne/spotifast/releases/download/v$version/spotifast-v$version-x86_64-pc-windows-msvc.zip"
       }
     }
   }
