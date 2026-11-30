@@ -9,9 +9,9 @@
       "hash": "AE3A08533F90242441D0A922B9BDAB42AAB3A57BF2F65F314B577F3FBC1B381B"
     }
   },
-  "bin": "spotifast.exe",
+  "bin": "./spotifast.exe",
   "shortcuts":[
-    ["spotifast.exe","Spotifast"]
+    ["./spotifast.exe","Spotifast"]
   ],
   "checkver": "github",
   "autoupdate": {
