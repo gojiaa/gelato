@@ -1,0 +1,25 @@
+{
+  "version": "1.6.7",
+  "description": "Every game you own, around one fire. A fast, native game launcher for Linux, macOS and Windows: Epic Games, GOG, Amazon, itch.io, Steam, emulators and your own games in one library.",
+  "homepage": "https://github.com/irori-app/irori",
+  "license": "GPL-3.0",
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/irori-app/irori/releases/download/v1.6.7/Irori-1.6.7-windows-portable.zip",
+      "hash": "469bb759d4f9ba9bccf20d52c1376a268cf141edb5361d3aab515964e2884a31"
+    }
+  },
+  "extract_dir": "Irori-portable",
+  "bin": "irori.exe",
+  "shortcuts":[
+    ["irori.exe","Irori"]
+  ],
+  "checkver": "github",
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/irori-app/irori/releases/download/v$version/Irori-$version-windows-portable.zip"
+      }
+    }
+  }
+}
