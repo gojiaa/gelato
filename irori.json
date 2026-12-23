@@ -14,7 +14,9 @@
   "shortcuts":[
     ["irori.exe","Irori"]
   ],
-  "checkver": "github",
+  "checkver": {
+    "github": "https://github.com/irori-app/irori"
+  },
   "autoupdate": {
     "architecture": {
       "64bit": {
