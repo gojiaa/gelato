@@ -1,28 +1,35 @@
 {
-  "version": "1.6.7",
-  "description": "Every game you own, around one fire. A fast, native game launcher for Linux, macOS and Windows: Epic Games, GOG, Amazon, itch.io, Steam, emulators and your own games in one library.",
-  "homepage": "https://irori.app",
-  "license": "GPL-3.0-or-later",
-  "architecture": {
-    "64bit": {
-      "url": "https://github.com/irori-app/irori/releases/download/v1.6.7/Irori-1.6.7-windows-portable.zip",
-      "hash": "469bb759d4f9ba9bccf20d52c1376a268cf141edb5361d3aab515964e2884a31"
-    }
-  },
-  "extract_dir": "Irori-portable",
-  "bin": "irori.exe",
-  "shortcuts":[
-    ["irori.exe","Irori"]
-  ],
-  "checkver": {
-      "github": "https://github.com/irori-app/irori"
-  },
-  "persist": ["config","cache","data"],
-  "autoupdate": {
+    "version": "1.6.8",
+    "description": "Every game you own, around one fire. A fast, native game launcher for Linux, macOS and Windows: Epic Games, GOG, Amazon, itch.io, Steam, emulators and your own games in one library.",
+    "homepage": "https://irori.app",
+    "license": "GPL-3.0-or-later",
     "architecture": {
-      "64bit": {
-        "url": "https://github.com/irori-app/irori/releases/download/v$version/Irori-$version-windows-portable.zip"
-      }
+        "64bit": {
+            "url": "https://github.com/irori-app/irori/releases/download/v1.6.8/Irori-1.6.8-windows-portable.zip",
+            "hash": "17c756242a48d20731bd99b5cc74558867f9c42baf4049c9fd8b0d57ae80327d"
+        }
+    },
+    "extract_dir": "Irori-portable",
+    "bin": "irori.exe",
+    "shortcuts": [
+        [
+            "irori.exe",
+            "Irori"
+        ]
+    ],
+    "checkver": {
+        "github": "https://github.com/irori-app/irori"
+    },
+    "persist": [
+        "config",
+        "cache",
+        "data"
+    ],
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/irori-app/irori/releases/download/v$version/Irori-$version-windows-portable.zip"
+            }
+        }
     }
-  }
 }
