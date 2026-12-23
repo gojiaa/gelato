@@ -1,0 +1,22 @@
+name: Excavator
+
+on:
+  schedule:
+    - cron: '20 */4 * * *' # Runs every 4 hours
+  workflow_dispatch:       # Allows manual runs from the Actions tab
+
+permissions:
+  contents: write
+
+jobs:
+  excavate:
+    name: Excavate
+    runs-on: windows-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Excavate
+        uses: ScoopInstaller/GithubActions@main
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
