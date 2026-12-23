@@ -1,24 +1,27 @@
 {
-  "version": "0.4.2",
-  "description": "A multi-platform proxy client based on ClashMeta, simple and easy to use, open-source and ad-free.",
-  "homepage": "https://github.com/pluralplay/FlClashX",
-  "license": "GPL-3.0",
-  "architecture": {
-    "64bit": {
-      "url": "https://github.com/pluralplay/FlClashX/releases/download/v0.4.2/FlClashX-windows-amd64.zip",
-      "hash": "bf1e05146b05c9d3006c09c4b3a904d0fe9da847c701355e137fb6ed8a6dc84a"
-    }
-  },
-  "bin": "FlClashX.exe",
-  "shortcuts": [
-    ["FlClashX.exe", "FlClashX"]
-  ],
-  "checkver": "github",
-  "autoupdate": {
+    "version": "0.5.12",
+    "description": "A multi-platform proxy client based on ClashMeta, simple and easy to use, open-source and ad-free.",
+    "homepage": "https://github.com/pluralplay/FlClashX",
+    "license": "GPL-3.0",
     "architecture": {
-      "64bit": {
-        "url": "https://github.com/pluralplay/FlClashX/releases/download/v$version/FlClashX-windows-amd64.zip"
-      }
+        "64bit": {
+            "url": "https://github.com/pluralplay/FlClashX/releases/download/v0.5.12/FlClashX-windows-amd64.zip",
+            "hash": "0ae7da7e8e71f267f4c962c5375d91f840a1bc361ddab5f1e6d8cf99873c5a25"
+        }
+    },
+    "bin": "FlClashX.exe",
+    "shortcuts": [
+        [
+            "FlClashX.exe",
+            "FlClashX"
+        ]
+    ],
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/pluralplay/FlClashX/releases/download/v$version/FlClashX-windows-amd64.zip"
+            }
+        }
     }
-  }
 }
