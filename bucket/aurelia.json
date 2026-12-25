@@ -9,7 +9,12 @@
       "hash": "f14670694a5d682eecb6ddd05b1a9478e13b72124dc4c0c409988719f63e8f14"
     }
   },
-  "bin": ["aurelia_windows_x86_64.exe", "aurelia"],
+  "bin": [
+      [
+        "aurelia_windows_x86_64.exe",
+        "aurelia"
+      ]
+    ],
   "checkver": {
       "github": "https://github.com/irori-app/irori"
   },
