@@ -1,0 +1,23 @@
+{
+  "version": "0.7.1",
+  "description": "Headless command-line Steam client for Linux, macOS and Windows, written in Rust.",
+  "homepage": "https://github.com/Drackrath/Aurelia",
+  "license": "GPL-3.0-or-later",
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/Drackrath/Aurelia/releases/download/v0.7.1/aurelia_windows_x86_64.exe",
+      "hash": "f14670694a5d682eecb6ddd05b1a9478e13b72124dc4c0c409988719f63e8f14"
+    }
+  },
+  "bin": "aurelia_windows_x86_64.exe",
+  "checkver": {
+      "github": "https://github.com/irori-app/irori"
+  },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/Drackrath/Aurelia/releases/download/v$version/aurelia_windows_x86_64.exe"
+      }
+    }
+  }
+}
