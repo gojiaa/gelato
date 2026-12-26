@@ -1,12 +1,12 @@
 {
-    "version": "0.5.12",
+    "version": "0.5.13",
     "description": "A multi-platform proxy client based on ClashMeta, simple and easy to use, open-source and ad-free.",
     "homepage": "https://github.com/pluralplay/FlClashX",
     "license": "GPL-3.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/pluralplay/FlClashX/releases/download/v0.5.12/FlClashX-windows-amd64.zip",
-            "hash": "0ae7da7e8e71f267f4c962c5375d91f840a1bc361ddab5f1e6d8cf99873c5a25"
+            "url": "https://github.com/pluralplay/FlClashX/releases/download/v0.5.13/FlClashX-windows-amd64.zip",
+            "hash": "5558b8ce18c383a79822a86824cf3eee82fa5bb64aa076f44ec965a05b57efdb"
         }
     },
     "bin": "FlClashX.exe",
