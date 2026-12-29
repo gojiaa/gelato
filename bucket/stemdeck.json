@@ -1,12 +1,12 @@
 {
-    "version": "0.23.1",
+    "version": "0.23.2",
     "description": "Stemdeck is an modern stem extraction platform for musicians,producers and hobbyists, designed to isolate vocals, drums, bass, piano and guitar for practice, transcription, remixing, and creative audio workflows through a modern and interactive interface",
     "homepage": "https://github.com/stemdeckapp/stemdeck",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/stemdeckapp/stemdeck/releases/download/v0.23.1/StemDeck-Windows-x64.NVIDIA.zip",
-            "hash": "0691ecad63aa6e9b2bb61a4b455e5515d8ca937a67d001d70fee9d9b42e92ff4"
+            "url": "https://github.com/stemdeckapp/stemdeck/releases/download/v0.23.2/StemDeck-Windows-x64.NVIDIA.zip",
+            "hash": "afa86df464fcca80c1b5b6cb0803644083642c8f6b1e0e9b9be6dfdd766c67ff"
         }
     },
     "bin": "StemDeck.exe",
