@@ -13,6 +13,7 @@
   "shortcuts":[
     ["ytm-rs.exe","Aeri"]
   ],
+  "persist": "data",
   "checkver": "github",
   "autoupdate": {
     "architecture": {
