@@ -1,0 +1,24 @@
+{
+  "version": "0.5.2",
+  "description": "Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes.",
+  "homepage": "https://github.com/crmne/spotifast",
+  "license": "GPL-3.0",
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/grapedjuice/aeri/releases/download/v0.5.2/aeri-portable-0.5.2.zip",
+      "hash": "b61e915754b73b7f1b822097f9da115d7c90c0b041528e7816ee424231a7a1dd"
+    }
+  },
+  "bin": "ytm-rs.exe",
+  "shortcuts":[
+    ["ytm-rs.exe","Aeri"]
+  ],
+  "checkver": "github",
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/grapedjuice/aeri/releases/download/v$version/aeri-portable-$version.zip"
+      }
+    }
+  }
+}
